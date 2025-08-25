@@ -1,1 +1,3 @@
-# app.py
+
+def hello():
+    return "Hello from CI/CD demo"
